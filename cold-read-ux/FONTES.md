@@ -28,6 +28,10 @@ No commit lido, o banco da UI UX Pro Max tinha 89 estilos (51 ativos, 29 complem
 
 As regras de formulário da UI UX Pro Max citam, por sua vez, GOV.UK Design System, Baymard Institute, Nielsen Norman Group e os padrões de autoria da WAI-ARIA. O parecer do segundo modelo cita Luke Wroblewski e Baymard para a validação de campo. O parecer sobre o levantamento cita, para a ordem das perguntas, Dillman e Tourangeau; para formulários, Wroblewski e o GOV.UK Design System; para suposições e validação, Bland e Osterwalder, Gothelf e Gilad; para a conversa com usuários, Fitzpatrick, Hall, Krug e Nielsen; para painéis, Few e Tufte. Nenhuma dessas fontes foi lida diretamente para esta versão: as regras entraram como proposta do parecer, e os números que ele traz estão marcados como ponto de partida.
 
+## A faixa de risco
+
+Os critérios de `references/faixa-de-risco.md` são da própria skill (custo do erro, ato sem volta, exposição). A ideia de classificar o pedido por risco antes de executar, e de pedir leitura humana conforme a faixa, foi calibrada por uma nota de pesquisa de uma empresa de análise de mercado, lida pelo autor em 1 dez 2026 sob assinatura. Nenhuma frase, tabela ou figura dessa nota foi usada. A referência completa (publicador, título, identificador e data) será acrescentada aqui quando o autor confirmar que a política de uso da assinatura permite citá-la.
+
 ## Skills de estética
 
 A etapa estética (`references/estetica.md`) nasceu de um teste do autor em 1 dez 2026. Três skills foram lidas e as instruções de cada uma foram aplicadas à mesma tela. Nada delas foi copiado ou parafraseado para dentro desta skill: o que entrou foi o processo do teste.

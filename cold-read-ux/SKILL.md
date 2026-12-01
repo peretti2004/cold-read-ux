@@ -6,7 +6,7 @@ license: MIT. Texto completo no arquivo LICENSE
 
 # Cold Read
 
-Versão 0.8 (proposta, 1 dez 2026). Na 0.6 a skill se chamava ux-de-tela; a 0.8 acrescenta a etapa estética. Autor: André Peretti. Licença MIT (arquivo `LICENSE`): uso, cópia, alteração e distribuição livres, mantido o aviso de autoria. Fontes externas em `FONTES.md`.
+Versão 0.9 (proposta, 1 dez 2026). Na 0.6 a skill se chamava ux-de-tela; a 0.8 acrescentou a etapa estética; a 0.9 acrescenta a faixa de risco do pedido. Autor: André Peretti. Licença MIT (arquivo `LICENSE`): uso, cópia, alteração e distribuição livres, mantido o aviso de autoria. Fontes externas em `FONTES.md`.
 
 ## Para que serve
 
@@ -42,7 +42,7 @@ A ordem é fixa:
    - o formato da entrega e para quem ela vai;
    - as ferramentas opcionais que a pessoa quer (seção "Ferramentas opcionais");
    - quando o pedido chega à identidade, a skill de estética: diga que a recomendada é a frontend-design, que ela não é obrigatória, e pergunte se a pessoa quer essa, outra ou nenhuma (`references/estetica.md`, seção 3).
-3. **Apresentar o plano de trabalho.** Curto, nesta ordem: o alvo; a situação e a profundidade; os passos; as referências que serão aplicadas e as que não serão, com o motivo; as ferramentas opcionais, cada uma com sim ou não; o que será entregue; o que não será testado; as decisões que continuam com o dono do produto.
+3. **Apresentar o plano de trabalho.** Curto, nesta ordem: o alvo; a situação e a profundidade; a faixa de risco do pedido (baixa, média ou alta), com o motivo em uma linha e quem precisa ler a tela antes de publicar (`references/faixa-de-risco.md`); os passos; as referências que serão aplicadas e as que não serão, com o motivo; as ferramentas opcionais, cada uma com sim ou não; o que será entregue; o que não será testado; as decisões que continuam com o dono do produto.
 4. **Esperar o sim.** Só a aprovação explícita do plano libera a execução. Correção ao plano gera plano novo, inteiro.
 5. **Executar e entregar.** Se, no meio, o trabalho pedir algo fora do plano (outro alvo, outra ferramenta, uma mudança de identidade), pare e diga, em vez de seguir.
 
@@ -51,7 +51,7 @@ Sem pessoa para responder (execução agendada ou sem acompanhamento), entregue 
 **Caminho curto.** A entrevista é dispensada, e o plano cabe em uma linha com um sim, só quando as quatro condições abaixo valem ao mesmo tempo:
 
 1. o projeto já tem o contexto do produto, a linha visual e a régua escritos;
-2. o pedido mexe em uma tela ou um componente só, e se limita a um texto ou rótulo, a um atributo de acessibilidade ou à correção de um defeito já apontado, sem fluxo novo, sem ato sem volta novo e sem mudar valor com nome;
+2. o pedido mexe em uma tela ou um componente só, e se limita a um texto ou rótulo, a um atributo de acessibilidade ou à correção de um defeito já apontado, sem fluxo novo, sem ato sem volta novo e sem mudar valor com nome, e o pedido é de faixa de risco baixa;
 3. o arquivo e a mudança esperada estão ditos no pedido, sem margem para duas leituras;
 4. nenhuma ferramenta opcional vai rodar.
 
@@ -66,7 +66,7 @@ Mesmo no caminho curto, a skill diz em uma linha o que vai fazer e espera o sim.
 4. **Todo texto de tela é escrito para quem ainda não domina o produto**.
 5. **O modo da tela define quanta expressão cabe nela.** São quatro: persuadir (o leitor decide e age: página de apresentação, preço), operar (o leitor cumpre uma tarefa: aplicação, painel, cadastro), ler (o leitor entende algo: documento, relatório, pauta) e mostrar (o leitor está diante do próprio trabalho: portfólio, galeria). Em operar e ler, a identidade entra por tipo, paleta, densidade e um gesto próprio, e nunca muda o lugar das coisas nem o jeito de um controle funcionar. O modo é da tela, e não do produto. Quando uma tela junta dois modos (ler um parecer e registrar a decisão), valem os limites do mais restrito. Persuadir vale só para página pública de apresentação, de aquisição ou de preço, nunca para decisão interna sobre dado do produto.
 6. **Passar na régua não é o pronto de uma tela.** O pronto é a régua, as práticas e a leitura a frio, na tela aberta de verdade. Se a sessão não consegue abrir a tela, ou não tem dado para mostrar todos os estados, é proibido simular a leitura a frio a partir do código: a entrega sai como "conferida só em código", com o roteiro para alguém capturar os estados que faltam e com toda conferência visual listada em "o que não foi testado".
-7. **Toda entrega diz o que não foi testado.** Leitura por modelo não substitui leitura por pessoa.
+7. **Toda entrega diz o que não foi testado.** Leitura por modelo não substitui leitura por pessoa. A faixa de risco do pedido diz quando a pessoa é necessária: em pedido de faixa média ou alta, a entrega abre dizendo quem precisa ler a tela antes de publicar e se isso foi feito. A skill informa e registra; publicar é decisão do dono.
 
 ## Como trabalhar
 
@@ -134,6 +134,7 @@ Nenhuma roda sem a pessoa dizer sim no plano. Ofereça as que fazem sentido para
 | `references/levantamento.md` | Quando o projeto não tem o arquivo de contexto do produto, ou quando o produto ou o público mudou |
 | `references/levantamento-completo.md` | Na segunda passada do levantamento, depois das quinze essenciais |
 | `references/do-contexto-ao-desenho.md` | Ao tirar derivações e premissas das respostas, ao propor melhorias de um produto, e quando um pedido contraria o contexto |
+| `references/faixa-de-risco.md` | Ao montar o plano de todo pedido que desenhe, mude ou revise tela |
 | `references/regua.md` | Ao montar a régua de um projeto e ao conferir uma tela contra os mínimos |
 | `references/praticas-de-tela.md` | Grupos A, C, D, E e F em toda tela. Grupo B, só em tela de acompanhamento ou de fluxo. G, quando há navegação entre telas. H, só com gráfico ou tabela de dados. I, só em tabela de trabalho, filtro ou operação longa. J, só em tela de leitura para decisão |
 | `references/texto-de-tela.md` | Sempre que a tela tiver texto novo ou alterado |
@@ -152,4 +153,4 @@ Nenhuma roda sem a pessoa dizer sim no plano. Ofereça as que fazem sentido para
 
 ## Limites desta versão
 
-Não cobre aplicativo nativo de celular, desempenho de carregamento, regras de uma tecnologia específica, idiomas escritos da direita para a esquerda, nem movimento como linguagem (animação elaborada). Para esses, use uma fonte própria e cite-a. As práticas dos grupos A a F nasceram de um projeto só; as de formulário, acessibilidade e identidade vêm de fontes externas, em paráfrase; as dos grupos I e J e as regras A-26 a A-30 vêm de uma segunda opinião de outro modelo, sem leitura da fonte primária. O levantamento de contexto e as regras de `do-contexto-ao-desenho.md` foram enriquecidos por uma segunda opinião de outro modelo e ainda não foram aplicados a um produto. A etapa estética foi usada uma vez, no manual desta skill. Nenhuma dessas partes foi provada em uso continuado por este autor.
+Não cobre aplicativo nativo de celular, desempenho de carregamento, regras de uma tecnologia específica, idiomas escritos da direita para a esquerda, nem movimento como linguagem (animação elaborada). Para esses, use uma fonte própria e cite-a. As práticas dos grupos A a F nasceram de um projeto só; as de formulário, acessibilidade e identidade vêm de fontes externas, em paráfrase; as dos grupos I e J e as regras A-26 a A-30 vêm de uma segunda opinião de outro modelo, sem leitura da fonte primária. O levantamento de contexto e as regras de `do-contexto-ao-desenho.md` foram enriquecidos por uma segunda opinião de outro modelo e ainda não foram aplicados a um produto. A etapa estética foi usada uma vez, no manual desta skill. A faixa de risco ainda não foi aplicada a um produto. Nenhuma dessas partes foi provada em uso continuado por este autor.

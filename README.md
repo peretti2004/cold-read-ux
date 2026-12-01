@@ -4,7 +4,7 @@ A UX skill for Claude. Before it designs or reviews a web screen, it interviews 
 
 **Manual: [peretti2004.github.io/cold-read-ux](https://peretti2004.github.io/cold-read-ux/)**
 
-The skill and its manual are written in Brazilian Portuguese. Version 0.8 is a proposal: it has been applied twice so far, and the manual says what has not been tested yet.
+The skill and its manual are written in Brazilian Portuguese. Version 0.9 is a proposal: it has been applied twice so far, and the manual says what has not been tested yet.
 
 ## What it does
 
@@ -12,24 +12,25 @@ The skill and its manual are written in Brazilian Portuguese. Version 0.8 is a p
 - **Collects product context once.** 15 essential questions, up to 85 depending on your answers, each marked as known, assumed or unknown.
 - **Turns answers into design premises** you confirm one by one. Any decision that departs from the default cites its premise.
 - **Checks against measurable minimums**: contrast, text size, touch target, line length.
+- **Rates the risk of each request.** Low, medium or high, decided before any work. On medium and high, the delivery says who must read the screen before it ships. The skill informs; you decide.
 - **Delivers by exception.** You read what failed, what was only partly met and what was not tested.
 - **Leaves taste to an aesthetics skill you choose.** The recommended one is Anthropic's frontend-design, and it is optional. Your premises and the minimums win over aesthetic guidance.
 
 ## Install
 
-In the Claude app: turn on code execution and file creation, open Customize, then Skills, then "+", "Create skill", "Upload a skill", and upload [`dist/cold-read-ux-v0.8.zip`](dist/cold-read-ux-v0.8.zip).
+In the Claude app: turn on code execution and file creation, open Customize, then Skills, then "+", "Create skill", "Upload a skill", and upload [`dist/cold-read-ux-v0.9.zip`](dist/cold-read-ux-v0.9.zip).
 
 In Claude Code:
 
 ```
-unzip cold-read-ux-v0.8.zip -d ~/.claude/skills/
+unzip cold-read-ux-v0.9.zip -d ~/.claude/skills/
 ```
 
 ## What is in this repository
 
 | Path | Contents |
 |---|---|
-| `cold-read-ux/` | The skill: `SKILL.md`, 13 reference files, 3 templates, sources and license |
+| `cold-read-ux/` | The skill: `SKILL.md`, 14 reference files, 3 templates, sources and license |
 | `dist/` | The same folder, zipped for upload |
 | `docs/index.html` | The manual, a single self-contained HTML file, served by GitHub Pages |
 | `LICENSE` | MIT |
@@ -48,6 +49,6 @@ MIT, Copyright (c) 2026 André Peretti.
 
 Cold Read é uma skill para o Claude desenhar e revisar telas web que quem não conhece o produto entende e consegue usar na primeira leitura. Ela pergunta antes de agir, registra quem usa o produto e em que condições, transforma isso em premissas que você confirma, e só então desenha ou revisa. Cada entrega diz o que cumpre, o que não cumpre e o que não foi testado.
 
-O manual está em [peretti2004.github.io/cold-read-ux](https://peretti2004.github.io/cold-read-ux/): a primeira parte apresenta a skill, e a segunda é o guia de uso. Para instalar, envie o arquivo [`dist/cold-read-ux-v0.8.zip`](dist/cold-read-ux-v0.8.zip) no aplicativo Claude, ou descompacte a pasta em `~/.claude/skills/`.
+O manual está em [peretti2004.github.io/cold-read-ux](https://peretti2004.github.io/cold-read-ux/): a primeira parte apresenta a skill, e a segunda é o guia de uso. Para instalar, envie o arquivo [`dist/cold-read-ux-v0.9.zip`](dist/cold-read-ux-v0.9.zip) no aplicativo Claude, ou descompacte a pasta em `~/.claude/skills/`.
 
-A versão 0.8 é uma proposta. Licença MIT.
+A versão 0.9 é uma proposta. Licença MIT.

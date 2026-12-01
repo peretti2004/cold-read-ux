@@ -193,7 +193,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
 <main id="conteudo" tabindex="-1">
 
 <section id="o-que-e" class="read">
-  <p class="meta">Manual da versão 0.8, proposta, de 1 dez 2026</p>
+  <p class="meta">Manual da versão 0.9, proposta, de 1 dez 2026</p>
   <h1 class="wide"><span class="brand">Cold <span class="hl">Read</span></span><span class="q">O que é esta tela, e para quem?</span></h1>
   <p class="lead" style="margin-top:var(--s-3)">É a primeira das dez perguntas da leitura a frio: a leitura de uma tela por quem não tem o contexto do projeto. Essa conferência fecha toda entrega, e deu o nome à skill.</p>
   <p>Cold Read é uma skill para o Claude desenhar e revisar telas web que quem não conhece o produto entende e consegue usar na primeira leitura.</p>
@@ -233,7 +233,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
     <dt>Toda decisão tem origem</dt>
     <dd>O que foge do padrão cita a premissa que o justifica. O que não tem premissa nem regra por trás é escolha de quem desenhou, e a entrega diz isso.</dd>
     <dt>A entrega diz o que não foi testado</dt>
-    <dd>Leitura por modelo não substitui leitura por pessoa. O que não foi conferido aparece escrito, em vez de ficar subentendido.</dd>
+    <dd>Leitura por modelo não substitui leitura por pessoa. O que não foi conferido aparece escrito, em vez de ficar subentendido. Quando o pedido é arriscado, a entrega diz quem precisa ler a tela antes de ela ir a público.</dd>
   </dl>
 </section>
 
@@ -293,7 +293,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
   <p>Aplicativo instalado pela loja do celular, programa instalado no computador, desempenho de carregamento, regras de uma tecnologia específica, idiomas escritos da direita para a esquerda, interface por voz e animação elaborada. Quando o seu produto cai num desses, a skill avisa logo nas primeiras perguntas.</p>
   <div class="note">
     <b>Ainda não provado</b>
-    <p>Esta é a versão 0.8, uma proposta. Até 1 dez 2026 ela foi aplicada duas vezes: na revisão de um formulário de cadastro, pelo código, e neste manual. A etapa estética foi usada uma vez, aqui. O questionário completo, a crítica completa e a ordenação de melhorias de um produto inteiro ainda não foram usados.</p>
+    <p>Esta é a versão 0.9, uma proposta. Até 1 dez 2026 ela foi aplicada duas vezes: na revisão de um formulário de cadastro, pelo código, e neste manual. A etapa estética foi usada uma vez, aqui. A faixa de risco ainda não foi aplicada a um produto. O questionário completo, a crítica completa e a ordenação de melhorias de um produto inteiro ainda não foram usados.</p>
   </div>
 </section>
 
@@ -301,7 +301,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
 
 <section id="instalar" class="read">
   <h2><span class="n">7</span>Instalar</h2>
-  <p>A skill vem num arquivo, <code>cold-read-ux-v0.8.zip</code>, com uma pasta de 19 arquivos. O identificador da skill é <code>cold-read-ux</code>, porque já existem skills públicas chamadas <code>cold-read</code>, de outro assunto. O arquivo está na pasta <code>dist</code> do repositório público da skill, em <a href="https://github.com/peretti2004/cold-read-ux">github.com/peretti2004/cold-read-ux</a>.</p>
+  <p>A skill vem num arquivo, <code>cold-read-ux-v0.9.zip</code>, com uma pasta de 20 arquivos. O identificador da skill é <code>cold-read-ux</code>, porque já existem skills públicas chamadas <code>cold-read</code>, de outro assunto. O arquivo está na pasta <code>dist</code> do repositório público da skill, em <a href="https://github.com/peretti2004/cold-read-ux">github.com/peretti2004/cold-read-ux</a>.</p>
   <h3>No aplicativo Claude</h3>
   <ol>
     <li>Nas configurações, em Capabilities, ligue a criação e edição de arquivos (execução de código).</li>
@@ -312,7 +312,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
   <p>Os nomes de menu são os da versão em inglês, conforme a <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">central de ajuda do Claude</a>, consultada em 1 dez 2026. Em plano Enterprise, quem administra a organização precisa ter liberado o uso de skills.</p>
   <h3>No Claude Code</h3>
   <p>Descompacte a pasta no diretório de skills do seu usuário:</p>
-  <div class="cmd"><code id="cmd1">unzip cold-read-ux-v0.8.zip -d ~/.claude/skills/</code><button type="button" id="copy1" data-copy="cmd1">Copiar</button></div>
+  <div class="cmd"><code id="cmd1">unzip cold-read-ux-v0.9.zip -d ~/.claude/skills/</code><button type="button" id="copy1" data-copy="cmd1">Copiar</button></div>
   <p id="copy-status" class="meta" role="status" aria-live="polite"></p>
 </section>
 
@@ -367,16 +367,28 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
 <section id="rapido" class="read">
   <h2><span class="n">11</span>Quando é rápido, quando para</h2>
   <h3>O caminho curto</h3>
-  <p>Para trocar um rótulo, não faz sentido entrevista. A skill pula as perguntas quando quatro condições valem juntas: o produto já tem contexto, régua e linha visual; o pedido mexe numa tela só, em texto, em acessibilidade ou num defeito já apontado; o arquivo e a mudança estão ditos sem dúvida; e nenhuma ferramenta opcional vai rodar. Mesmo assim, ela diz em uma linha o que vai fazer e espera o sim.</p>
+  <p>Para trocar um rótulo, não faz sentido entrevista. A skill pula as perguntas quando quatro condições valem juntas: o produto já tem contexto, régua e linha visual; o pedido mexe numa tela só, em texto, em acessibilidade ou num defeito já apontado, e é de risco baixo (a faixa de risco vem explicada logo abaixo); o arquivo e a mudança estão ditos sem dúvida; e nenhuma ferramenta opcional vai rodar. Mesmo assim, ela diz em uma linha o que vai fazer e espera o sim.</p>
   <h3>A trava de contradição</h3>
   <p>Se um pedido contraria uma premissa que você confirmou, a skill para antes de desenhar e pergunta: a premissa se mantém, ou o contexto mudou? Por exemplo, um pedido de texto pequeno e cinza num produto cujo público tem mais de 50 anos. Você decide, e a mudança fica registrada.</p>
+  <h3>A faixa de risco</h3>
+  <p>Todo plano diz a faixa de risco do pedido: quanto custa a skill errar sem perceber. A faixa decide quem precisa ler a tela antes de ela ir a público.</p>
+  <div class="tw wide"><table>
+    <caption>Tabela 3. As três faixas de risco</caption>
+    <thead><tr><th scope="col">Faixa</th><th scope="col">Quando</th><th scope="col">Quem lê antes de publicar</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Baixa</th><td>Ajuste de texto ou de aparência, correção de algo que já funcionava, tela de pouco uso</td><td>A conferência da skill basta</td></tr>
+      <tr><th scope="row">Média</th><td>Formulário ou fluxo novo, tela que muita gente usa todo dia, um jeito de interagir que a pessoa precisa aprender</td><td>Alguém de fora do projeto. A skill prepara as imagens e o roteiro</td></tr>
+      <tr><th scope="row">Alta</th><td>Perda que não se desfaz, pagamento, dado pessoal sensível, texto exigido por lei, mudança na navegação do produto</td><td>Uma pessoa do público e quem responde pela regra. A entrega abre com o aviso de que a conferência da skill não basta</td></tr>
+    </tbody>
+  </table></div>
+  <p>A skill avisa e registra. Publicar continua sendo decisão sua. Nas faixas média e alta, a entrega também indica uma ou duas medidas de uso para você acompanhar depois, como quantas pessoas concluem a tarefa sem pedir ajuda.</p>
 </section>
 
 <section id="ferramentas" class="read">
   <h2><span class="n">12</span>Ferramentas opcionais</h2>
   <p>Nenhuma roda sem o seu sim no plano.</p>
   <div class="tw wide"><table>
-    <caption>Tabela 3. Ferramentas que a skill oferece</caption>
+    <caption>Tabela 4. Ferramentas que a skill oferece</caption>
     <thead><tr><th scope="col">Ferramenta</th><th scope="col">O que acrescenta</th><th scope="col">O que custa</th></tr></thead>
     <tbody>
       <tr><th scope="row">Régua do projeto</th><td>Confere os mínimos por programa</td><td>Nada, se o projeto já tem a sua</td></tr>
@@ -400,13 +412,14 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
   <h2><span class="n">13</span>Mapa dos arquivos</h2>
   <p>As regras vivem nos arquivos da skill, e este manual não as repete. A skill lê cada arquivo só quando o trabalho pede.</p>
   <div class="tw wide"><table>
-    <caption>Tabela 4. Os 19 arquivos do pacote</caption>
+    <caption>Tabela 5. Os 20 arquivos do pacote</caption>
     <thead><tr><th scope="col">Arquivo</th><th scope="col">O que tem</th><th scope="col">Quando é lido</th></tr></thead>
     <tbody>
       <tr><th scope="row"><code>SKILL.md</code></th><td>A entrada: a regra da entrevista, as oito regras fixas e as cinco situações</td><td>Sempre</td></tr>
       <tr><th scope="row"><code>levantamento.md</code></th><td>O método do levantamento e as 15 perguntas essenciais</td><td>Quando o produto não tem contexto escrito</td></tr>
       <tr><th scope="row"><code>levantamento-completo.md</code></th><td>As 42 perguntas completas e os 14 módulos</td><td>Na segunda passada do levantamento</td></tr>
       <tr><th scope="row"><code>do-contexto-ao-desenho.md</code></th><td>Como resposta vira premissa, e como o contexto ordena as melhorias</td><td>Ao propor premissas e melhorias</td></tr>
+      <tr><th scope="row"><code>faixa-de-risco.md</code></th><td>As três faixas de risco de um pedido e o que cada uma exige antes de publicar</td><td>Ao montar todo plano</td></tr>
       <tr><th scope="row"><code>regua.md</code></th><td>Os mínimos, com faixa e motivo, e a lista do que não usar</td><td>Ao montar a régua e ao conferir uma tela</td></tr>
       <tr><th scope="row"><code>praticas-de-tela.md</code></th><td>54 práticas em dez grupos</td><td>Em toda tela, só os grupos que ela pede</td></tr>
       <tr><th scope="row"><code>texto-de-tela.md</code></th><td>Como escrever rótulo, mensagem e legenda</td><td>Quando a tela tem texto novo</td></tr>
@@ -433,7 +446,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
   <h3>As quinze respostas</h3>
   <p>A skill preencheu de antemão e marcou tudo como suposição. O dono confirmou doze e corrigiu três.</p>
   <div class="tw wide"><table>
-    <caption>Tabela 5. Respostas essenciais deste manual</caption>
+    <caption>Tabela 6. Respostas essenciais deste manual</caption>
     <thead><tr><th scope="col">N.º</th><th scope="col">Pergunta</th><th scope="col">Resposta</th><th scope="col">Marca</th></tr></thead>
     <tbody>
       <tr><td class="num">M-1</td><td>Onde roda</td><td>Navegador, no computador e no celular</td><td><span class="tag">sabida</span></td></tr>
@@ -453,11 +466,11 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
       <tr><td class="num">N-3</td><td>Quem paga é quem usa</td><td>Não há compra</td><td><span class="tag">sabida</span></td></tr>
     </tbody>
   </table></div>
-  <p>Do que saiu daí: o leitor mais frágil é quem chega pela primeira vez, sabe pouco de UX e abre no celular. O contraste segue o mínimo comum, de 4,5 para 1: as três razões que pediriam um contraste maior (idade acima de 50, necessidade de acessibilidade e projeção) caíram nas correções. E o manual tem dois modos, isto é, duas coisas que o leitor vem fazer: decidir, na parte 1, e consultar, na parte 2.</p>
+  <p>Do que saiu daí: o leitor mais frágil é quem chega pela primeira vez, sabe pouco de UX e abre no celular. O contraste segue o mínimo comum, de 4,5 para 1: as três razões que pediriam um contraste maior (idade acima de 50, necessidade de acessibilidade e projeção) caíram nas correções. E o manual tem dois modos, isto é, duas coisas que o leitor vem fazer: decidir, na parte 1, e consultar, na parte 2. A faixa de risco é baixa: errar custa um incômodo leve, e a página não grava nada.</p>
 
   <h3>As premissas</h3>
   <div class="tw wide"><table>
-    <caption>Tabela 6. Premissas de desenho deste manual</caption>
+    <caption>Tabela 7. Premissas de desenho deste manual</caption>
     <thead><tr><th scope="col">N.º</th><th scope="col">Premissa</th><th scope="col">Marca</th><th scope="col">Decisão do dono</th></tr></thead>
     <tbody>
       <tr><td class="num">PR-01</td><td>Como o manual convence e também ensina, ele tem duas partes separadas</td><td><span class="tag">sabida</span></td><td>Confirmada</td></tr>
@@ -478,7 +491,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
   <p>Na versão 0.8 o desvio foi corrigido. A primeira tela e um bloco de tabela foram desenhados três vezes, cada vez seguindo uma skill de estética: frontend-design, Impeccable e Taste Skill. O dono viu as três lado a lado e escolheu a da frontend-design. Pediu uma mudança: o nome da skill tinha de aparecer junto da pergunta de abertura.</p>
   <p>O gesto próprio da direção é o marca-texto amarelo. Ele marca o que um leitor de fora não entendeu, na figura 1, e a seção em que você está, no índice. As fontes são a Bricolage Grotesque, nos títulos e rótulos, e a Literata, no texto.</p>
   <div class="tw wide"><table>
-    <caption>Tabela 7. Onde a orientação estética contrariou a Cold Read, nas três direções</caption>
+    <caption>Tabela 8. Onde a orientação estética contrariou a Cold Read, nas três direções</caption>
     <thead><tr><th scope="col">Skill</th><th scope="col">O que ela pedia</th><th scope="col">O que isso contraria</th><th scope="col">O que foi feito</th></tr></thead>
     <tbody>
       <tr><th scope="row">frontend-design</th><td>Não usar letra de largura fixa em rótulo pequeno</td><td>Nada. Contrariava só a versão anterior deste manual</td><td>Os rótulos passaram para a fonte dos títulos. A largura fixa ficou só no código</td></tr>
@@ -491,7 +504,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
   <h3>A conferência</h3>
   <p>A página foi aberta de verdade em quatro condições: 1366 px e 390 px no tema claro, 1366 px no tema escuro e 320 px. Quem leu foi a mesma sessão que desenhou, que é a leitura que vale menos.</p>
   <div class="tw wide"><table>
-    <caption>Tabela 8. Contraste medido, contra o mínimo do perfil</caption>
+    <caption>Tabela 9. Contraste medido, contra o mínimo do perfil</caption>
     <thead><tr><th scope="col">Par de cores</th><th scope="col">Tema claro</th><th scope="col">Tema escuro</th><th scope="col">Mínimo</th></tr></thead>
     <tbody>
 <tr><th scope="row">Texto sobre a página</th><td class="num">12,8 para 1</td><td class="num">15,2 para 1</td><td class="num">4,5 para 1</td></tr>
@@ -509,7 +522,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
   </table></div>
   <p>Também conferido por programa: nenhum texto abaixo de 14 px; todo alvo de clique com 44 px ou mais; de 59 a 69 caracteres por linha no texto corrido; nenhuma rolagem lateral nas três larguras; títulos em ordem, sem pular nível; as duas fontes carregadas do próprio arquivo; a ordem do teclado igual à ordem visual.</p>
   <div class="tw wide"><table>
-    <caption>Tabela 9. Entrega por exceção desta página</caption>
+    <caption>Tabela 10. Entrega por exceção desta página</caption>
     <thead><tr><th scope="col">O que se viu</th><th scope="col">Regra ou pergunta</th><th scope="col">Gravidade</th><th scope="col">Destino</th></tr></thead>
     <tbody>
       <tr><td>No celular, as tabelas largas rolam de lado, e o único sinal disso é a última coluna cortada</td><td>Leitura a frio, pergunta 7</td><td>Incomoda</td><td><span class="tag no">Aberto</span></td></tr>
@@ -541,7 +554,7 @@ footer{margin-top:var(--s-5);border-top:2px solid var(--ink);padding-top:var(--s
   <p>A lista completa, com repositório, versão e licença de cada fonte, está no arquivo <code>FONTES.md</code> do pacote. As três skills públicas que serviram de base são distribuídas sob as licenças MIT e Apache-2.0.</p>
   <p>A Cold Read é distribuída sob a licença MIT, de André Peretti. Você pode usar, copiar, alterar e redistribuir a skill e este manual, inclusive em produto comercial. A única condição é manter o aviso de autoria e o texto da licença, que está no arquivo <code>LICENSE</code> do pacote. A skill é oferecida como está, sem garantia.</p>
   <p>A frontend-design e a Impeccable são distribuídas sob a licença Apache-2.0, e a Taste Skill, sob a MIT; nenhuma delas vem no pacote. As fontes tipográficas desta página, Bricolage Grotesque e Literata, são distribuídas sob a licença OFL-1.1 e estão embutidas no arquivo.</p>
-  <footer>Cold Read 0.8, proposta. Autor: André Peretti. Licença MIT. Manual de 1 dez 2026.</footer>
+  <footer>Cold Read 0.9, proposta. Autor: André Peretti. Licença MIT. Manual de 1 dez 2026.</footer>
 </section>
 
 </main>

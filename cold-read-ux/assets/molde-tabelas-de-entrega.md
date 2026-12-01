@@ -8,6 +8,13 @@ Toda entrega de tela (pull request, mock, revisão) leva as tabelas abaixo, por 
 
 **Sem tela aberta.** Se a sessão não conseguiu abrir a tela ou mostrar todos os estados, a entrega diz no alto "conferida só em código", a tabela 2 não é preenchida, e segue o roteiro do que alguém precisa capturar.
 
+## Faixa de risco
+
+- Faixa do pedido: <baixa, média ou alta>, porque <a pergunta que respondeu sim>.
+- Quem precisa ler antes de publicar: <ninguém além da sessão | alguém de fora | alguém do público e quem responde pela regra>. Feito? <sim, por quem | não>.
+- Em faixa alta, a entrega abre com: "A conferência desta sessão não basta para publicar esta tela."
+- Sinal para acompanhar depois de publicar (faixas média e alta): <uma ou duas medidas de uso>.
+
 ## Premissas desta tela
 
 - Premissas do produto que valem para a tela: <números>.
